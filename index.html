@@ -1,0 +1,1351 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>绿竹影视_绿竹影视官方网站_原创高清视频内容平台</title>
+<meta name="description" content="绿竹影视官方网站，专注自然影像与真实故事的原创视频品牌，为企业与创作者搭建高清正版内容生态，持续输出有温度的作品。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4d3a'/%3E%3Cpath d='M32 12c10 6 16 14 16 22a16 16 0 1 1-32 0c0-8 6-16 16-22z' fill='%237fbf8f'/%3E%3Cpath d='M32 22v26' stroke='%231f4d3a' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green-900:#173d2c;
+  --green-700:#1f4d3a;
+  --green-500:#2f7a55;
+  --green-300:#7fbf8f;
+  --green-100:#e6f2e8;
+  --earth-700:#6b5236;
+  --earth-400:#b79a72;
+  --earth-100:#f3ecdf;
+  --ink:#20251f;
+  --ink-soft:#4a544b;
+  --line:#d9e3d8;
+  --bg:#f7faf5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(23,61,44,.09);
+  --stick-h:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick-h)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--green-700);text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.32;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.grid{display:grid;gap:clamp(16px,2.2vw,28px);grid-template-columns:minmax(0,1fr)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ============ 吸顶：公告条 + 页头 ============ */
+.stick-wrap{
+  position:sticky;top:0;z-index:80;
+  box-shadow:0 2px 14px rgba(23,61,44,.08);
+}
+.announce{
+  background:linear-gradient(90deg,var(--green-900),var(--green-500) 60%,var(--earth-700));
+  color:#eef7ee;
+  font-size:.82rem;
+  letter-spacing:.2px;
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:12px;
+  min-height:36px;padding:6px 0;flex-wrap:wrap;
+}
+.announce .dot{
+  width:8px;height:8px;border-radius:50%;background:#a7e6b5;
+  box-shadow:0 0 0 4px rgba(167,230,181,.22);flex:none;
+  animation:pulse 2.4s infinite;
+}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(167,230,181,0)}}
+.announce strong{color:#fff;font-weight:600}
+.announce .ann-list{display:flex;gap:18px;flex-wrap:wrap;overflow:hidden}
+.announce .ann-list a{color:#dff3e2;text-decoration:underline;text-underline-offset:3px}
+.announce .ann-list a:hover{color:#fff}
+
+.site-head{background:#fffffff2;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-inner{
+  display:flex;align-items:center;gap:clamp(10px,2vw,28px);
+  min-height:74px;padding:10px 0;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt b{font-size:1.12rem;letter-spacing:1.5px;color:var(--green-900)}
+.brand-txt span{font-size:.66rem;letter-spacing:2.4px;color:var(--earth-700);text-transform:uppercase}
+.main-nav{flex:1 1 auto;min-width:0}
+.main-nav ul{display:flex;gap:clamp(8px,1.4vw,22px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  font-size:.93rem;color:var(--ink-soft);padding:6px 2px;position:relative;display:inline-block;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover{color:var(--green-700);border-color:var(--green-300)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:172px;height:36px;border:1px solid var(--line);border-radius:999px;
+  padding:0 34px 0 14px;font-size:.85rem;background:var(--bg);color:var(--ink);
+  outline:none;transition:border-color .2s,box-shadow .2s,width .25s;
+}
+.search-box input:focus{border-color:var(--green-500);box-shadow:0 0 0 3px rgba(47,122,85,.14);width:200px}
+.search-box button{
+  position:absolute;right:3px;width:30px;height:30px;border:0;border-radius:50%;
+  background:var(--green-700);color:#fff;display:grid;place-items:center;font-size:.8rem;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:999px;border:1px solid transparent;font-size:.9rem;font-weight:600;
+  padding:10px 20px;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--green-700);color:#fff}
+.btn-primary:hover{background:var(--green-900);box-shadow:0 8px 18px rgba(23,61,44,.24)}
+.btn-ghost{background:transparent;color:var(--green-700);border-color:var(--green-300)}
+.btn-ghost:hover{background:var(--green-100)}
+.btn-earth{background:var(--earth-700);color:#fff}
+.btn-earth:hover{background:#54401f}
+.nav-toggle{
+  display:none;background:var(--green-100);border:1px solid var(--line);color:var(--green-900);
+  border-radius:10px;width:42px;height:38px;font-size:1.1rem;
+}
+
+/* ============ 首屏 ============ */
+.hero{padding:clamp(30px,5vw,66px) 0 clamp(26px,4vw,46px);position:relative;overflow:hidden;
+  background:
+    radial-gradient(680px 340px at 88% -10%,rgba(127,191,143,.24),transparent 70%),
+    radial-gradient(520px 320px at -6% 108%,rgba(183,154,114,.16),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:clamp(22px,3.4vw,52px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:2px;
+  color:var(--green-700);background:var(--green-100);border:1px solid #cfe4d4;
+  border-radius:999px;padding:5px 14px;margin-bottom:16px;font-weight:600;
+}
+.hero h1{font-size:clamp(2.05rem,4.6vw,3.5rem);letter-spacing:1px;color:var(--green-900);margin-bottom:14px}
+.hero h1 .leaf{color:var(--green-500)}
+.hero-lead{font-size:1.04rem;color:var(--ink-soft);max-width:36em}
+.hero-intro{
+  font-size:.94rem;color:var(--ink-soft);border-left:3px solid var(--green-300);
+  padding-left:14px;margin:16px 0 22px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.4rem;color:var(--green-700);letter-spacing:.5px;line-height:1.2}
+.stat span{font-size:.76rem;color:var(--ink-soft)}
+.hero-art{position:relative}
+.hero-frame{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 54px rgba(23,61,44,.22);
+  border:1px solid #cfe0d2;background:#eaf3ea;aspect-ratio:16/11;
+}
+.hero-frame img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:10px 16px;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.8rem;color:var(--ink-soft);max-width:230px;
+}
+.hero-badge b{color:var(--green-700);display:block;font-size:.92rem}
+
+/* ============ 通用 section ============ */
+section{padding:clamp(34px,5vw,64px) 0}
+.sec-head{margin-bottom:clamp(20px,3vw,34px);max-width:52em}
+.sec-tag{font-size:.76rem;letter-spacing:2px;color:var(--earth-700);font-weight:700;text-transform:uppercase;display:block;margin-bottom:8px}
+.sec-head h2{font-size:clamp(1.45rem,2.7vw,2.05rem);color:var(--green-900)}
+.sec-head p{color:var(--ink-soft);font-size:.96rem;margin:0}
+
+/* 焦点区：大图 + 文字列表 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,6.4fr) minmax(0,3.6fr);gap:clamp(18px,2.6vw,34px);align-items:start}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.focus-main .cover{aspect-ratio:16/9;overflow:hidden;background:#eaf3ea}
+.focus-main .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.focus-main:hover .cover img{transform:scale(1.035)}
+.focus-body{padding:clamp(16px,2.2vw,26px)}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{font-size:.72rem;background:var(--green-100);color:var(--green-700);border-radius:999px;padding:3px 10px;font-weight:600}
+.tag.earth{background:var(--earth-100);color:var(--earth-700)}
+.focus-body h3{font-size:clamp(1.12rem,2vw,1.42rem);color:var(--green-900);margin-bottom:8px}
+.focus-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:14px}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:.78rem;color:#7c8a7d;align-items:center}
+.meta .who{color:var(--green-700);font-weight:600}
+
+.side-list{display:flex;flex-direction:column;gap:14px}
+.side-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.side-item:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--green-300)}
+.side-item h4{font-size:.98rem;color:var(--ink);margin-bottom:6px}
+.side-item p{font-size:.82rem;color:var(--ink-soft);margin:0 0 10px}
+
+/* 视频列表（文字流） */
+.video-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.video-item{
+  display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr) auto;
+  gap:clamp(12px,2vw,22px);align-items:center;
+  padding:20px 4px;border-bottom:1px solid var(--line);
+  transition:background .2s;
+}
+.video-item:hover{background:#f1f7f1}
+.video-item .idx{
+  font-size:1.02rem;font-weight:700;color:var(--earth-400);letter-spacing:1px;
+  width:2.2em;text-align:center;flex:none;
+}
+.video-main h3{font-size:1.04rem;margin-bottom:5px;color:var(--green-900)}
+.video-main p{font-size:.85rem;color:var(--ink-soft);margin:0 0 8px}
+.video-acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.76rem;
+  padding:4px 12px;color:var(--ink-soft);display:inline-flex;align-items:center;gap:5px;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--green-300);color:var(--green-700);background:var(--green-100)}
+.mini-btn.liked{background:var(--green-100);border-color:var(--green-300);color:var(--green-700);font-weight:700}
+.mini-btn.faved{border-color:#c98f4a;color:#a86a25;background:#fdf3e5}
+.score{font-size:.78rem;color:#8a968a;white-space:nowrap}
+
+/* 关键词解析 / 品牌深度 */
+.deep{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.deep-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:clamp(20px,3vw,44px);align-items:start}
+.deep h3{font-size:1.1rem;color:var(--green-900);margin-top:1.4em}
+.deep h3:first-child{margin-top:0}
+.deep p{font-size:.94rem;color:var(--ink-soft)}
+.deep-aside{position:sticky;top:calc(var(--stick-h) + 18px)}
+.aside-card{background:var(--green-100);border:1px solid #cfe4d4;border-radius:var(--radius);padding:20px;margin-bottom:16px}
+.aside-card h4{font-size:.96rem;color:var(--green-900);margin-bottom:10px}
+.aside-card ul{margin:0;padding-left:1.1em;font-size:.85rem;color:var(--ink-soft)}
+.aside-card li{margin-bottom:7px}
+.aside-quote{background:var(--earth-100);border:1px solid #e2d5bd;border-radius:var(--radius);padding:20px;font-size:.88rem;color:var(--earth-700)}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.2vw,26px)}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s;
+}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic .status{font-size:.72rem;font-weight:700;color:var(--green-500);letter-spacing:1px}
+.topic h3{font-size:1.05rem;color:var(--green-900);margin:0}
+.topic p{font-size:.84rem;color:var(--ink-soft);margin:0}
+.topic ol{margin:0;padding-left:1.15em;font-size:.82rem;color:var(--ink-soft)}
+.topic ol li{margin-bottom:6px}
+.topic.featured{background:linear-gradient(160deg,#fff,#eef6ee);border-color:#cadfc9}
+
+/* 作者矩阵：双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.2vw,26px)}
+.author{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+}
+.avatar{
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  font-size:1.22rem;font-weight:700;color:#fff;flex:none;letter-spacing:1px;
+}
+.a1{background:linear-gradient(140deg,#2f7a55,#7fbf8f)}
+.a2{background:linear-gradient(140deg,#8a6b3f,#c9a86f)}
+.a3{background:linear-gradient(140deg,#3d5f7a,#7fa3bf)}
+.a4{background:linear-gradient(140deg,#5c4a7a,#a48fc4)}
+.a5{background:linear-gradient(140deg,#7a4a4a,#c48f8f)}
+.a6{background:linear-gradient(140deg,#4a6b4a,#9fc49a)}
+.author h3{font-size:1rem;margin-bottom:2px;color:var(--green-900)}
+.author .field{font-size:.76rem;color:var(--earth-700);font-weight:700;margin-bottom:6px}
+.author .nums{font-size:.76rem;color:#7c8a7d;margin-bottom:6px}
+.author p{font-size:.83rem;color:var(--ink-soft);margin:0 0 10px}
+.author .mini-btn{align-self:flex-start}
+
+/* 评价 */
+.comment-wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,22px)}
+.comment{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--green-300);
+  border-radius:12px;padding:16px 18px;
+}
+.comment:nth-child(even){border-left-color:var(--earth-400)}
+.comment p{font-size:.88rem;color:var(--ink);margin:0 0 8px}
+.comment .cmeta{font-size:.76rem;color:#8a968a;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.comment .stars{color:#d99a3a;letter-spacing:1px}
+
+/* 企业动态 + 伙伴 */
+.split-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:clamp(20px,3vw,38px);align-items:start}
+.news-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.news-list li{
+  display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:baseline;
+  padding:14px 0;border-bottom:1px dashed var(--line);
+}
+.news-list time{font-size:.76rem;color:var(--earth-700);white-space:nowrap;font-weight:700}
+.news-list h3{font-size:.94rem;margin:0 0 2px;color:var(--ink)}
+.news-list p{font-size:.8rem;color:var(--ink-soft);margin:0}
+.partner-wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;
+  font-size:.86rem;font-weight:600;color:var(--green-700);display:flex;align-items:center;gap:9px;
+}
+.partner i{width:10px;height:10px;border-radius:3px;background:var(--green-300);display:inline-block;flex:none}
+.partner:nth-child(2n) i{background:var(--earth-400)}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--green-300);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;font-size:.92rem;color:var(--green-900);
+  list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:baseline;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--green-500);font-weight:700;flex:none}
+details[open] summary::after{content:"－"}
+details p{font-size:.85rem;color:var(--ink-soft);margin:10px 0 0}
+
+/* CTA 投稿 */
+.cta{
+  background:linear-gradient(120deg,var(--green-900),var(--green-500) 70%,var(--earth-700));
+  color:#eaf6ec;border-radius:22px;padding:clamp(26px,4vw,48px);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);margin-bottom:8px}
+.cta p{color:#d5ead8;font-size:.92rem;margin:0;max-width:44em}
+.cta-actions{display:flex;gap:12px;flex-wrap:wrap}
+.cta .btn-primary{background:#fff;color:var(--green-900)}
+.cta .btn-primary:hover{background:#e9f5ea}
+.cta .btn-ghost{border-color:#a9d3b0;color:#eaf6ec}
+.cta .btn-ghost:hover{background:#ffffff1f}
+
+/* 页脚 */
+footer{background:var(--green-900);color:#c8ddcb;padding:clamp(34px,5vw,58px) 0 26px;margin-top:10px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.foot-brand b{color:#fff;font-size:1.1rem;letter-spacing:2px;display:block;margin-bottom:8px}
+.foot-brand p{font-size:.84rem;color:#a8c4ae;margin:0 0 6px}
+.foot-col h3{font-size:.88rem;color:#fff;margin-bottom:12px;letter-spacing:1px}
+.foot-col ul{list-style:none;margin:0;padding:0;font-size:.83rem}
+.foot-col li{margin-bottom:8px}
+.foot-col a{color:#b8d3bc}
+.foot-col a:hover{color:#fff}
+.foot-bottom{
+  margin-top:clamp(24px,4vw,40px);padding-top:18px;border-top:1px solid #2c5a43;
+  font-size:.78rem;color:#96b39c;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+
+/* 搜索反馈 / toast / 弹窗 */
+.search-feedback{
+  display:none;font-size:.84rem;background:var(--green-100);border:1px solid #cfe4d4;
+  border-radius:10px;padding:10px 14px;margin:0 0 18px;color:var(--green-900);
+}
+.search-feedback.show{display:block}
+.search-highlight{outline:3px solid #a7e6b5;outline-offset:3px;border-radius:10px}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--green-900);color:#fff;font-size:.86rem;padding:11px 22px;border-radius:999px;
+  box-shadow:0 12px 30px rgba(23,61,44,.32);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,38,27,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:180;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;width:min(460px,100%);padding:24px;
+  box-shadow:0 26px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--green-900);font-size:1.1rem;margin-bottom:8px}
+.modal p{font-size:.86rem;color:var(--ink-soft)}
+.modal .close{align-self:flex-end;background:none;border:0;font-size:1.3rem;color:#8a968a;float:right;line-height:1}
+.modal label{display:block;font-size:.82rem;color:var(--ink-soft);margin:12px 0 5px;font-weight:600}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;
+  font-size:.86rem;font-family:inherit;background:var(--bg);outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--green-500);box-shadow:0 0 0 3px rgba(47,122,85,.13)}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.share-row button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;font-size:.83rem;color:var(--ink-soft)}
+.share-row button:hover{border-color:var(--green-300);color:var(--green-700)}
+
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--green-700);color:#fff;border:0;font-size:1.05rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(23,61,44,.3);opacity:0;pointer-events:none;transition:opacity .25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* 响应式 */
+@media (max-width:980px){
+  :root{--stick-h:150px}
+  .hero-grid,.focus-grid,.deep-grid,.split-grid{grid-template-columns:minmax(0,1fr)}
+  .deep-aside{position:static}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .main-nav ul{justify-content:flex-start}
+}
+@media (max-width:760px){
+  :root{--stick-h:132px}
+  .nav-toggle{display:grid}
+  .main-nav{
+    order:5;flex-basis:100%;display:none;
+    border-top:1px solid var(--line);padding-top:10px;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:2px}
+  .main-nav a{display:block;padding:9px 4px;border-bottom:1px solid #eef3ed}
+  .search-box input{width:132px}
+  .search-box input:focus{width:158px}
+  .head-tools{margin-left:auto}
+  .author-grid,.comment-wall,.faq,.topic-grid,.partner-wall{grid-template-columns:minmax(0,1fr)}
+  .video-item{grid-template-columns:auto minmax(0,1fr)}
+  .video-item .score{grid-column:2;text-align:left}
+  .cta{grid-template-columns:minmax(0,1fr)}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .stat{padding:10px}
+  .stat b{font-size:1.12rem}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .announce .ann-list{gap:10px;font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-wrap">
+  <div class="announce">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <strong>官方发布</strong>
+      <div class="ann-list">
+        <span>《山径二十四节气》第 8 集「大雪」已上线 · 4K 高清</span>
+        <a href="#videos">查看本次新增 6 条原创内容</a>
+        <a href="#news">绿竹影视创作者扶持计划第三期开放报名</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head" id="top">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="绿竹影视官方网站首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="绿竹影视竹叶品牌标识">
+          <rect width="64" height="64" rx="14" fill="#1f4d3a"></rect>
+          <path d="M32 10c11 7 17 15 17 24a17 17 0 1 1-34 0c0-9 6-17 17-24z" fill="#7fbf8f"></path>
+          <path d="M32 20v30" stroke="#173d2c" stroke-width="3"></path>
+          <path d="M32 30l-9-6M32 38l9-7" stroke="#173d2c" stroke-width="2.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="brand-txt">
+          <b>绿竹影视</b>
+          <span>GREENBAMBOO FILM</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">原创视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#deep">品牌深度</a></li>
+          <li><a href="#voices">口碑评价</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索视频 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button" aria-label="执行搜索">🔍</button>
+        </div>
+        <button class="btn btn-primary" id="submitOpen" type="button">投稿</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- S2 首屏 -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div id="searchFeedback" class="search-feedback" role="status" aria-live="polite"></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">官方网站 · 原创高清视频平台</span>
+          <h1>绿竹影视 <span class="leaf">·</span> 让真实的自然影像被看见</h1>
+          <p class="hero-lead">绿竹影视是一家深耕自然影像与真实生活记录的视频品牌，以原创、正版、高清为底线，持续为企业与创作者搭建品质内容生态。</p>
+          <p class="hero-intro">作为绿竹影视官方网站，我们坚持「用户至上」的选片标准：不追热度泡沫，只做值得反复观看的精品内容。每一部作品都经过选题评审、实地拍摄与后期质检三道工序，让创作者被尊重，让观众被陪伴。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#videos">立即观看原创视频</a>
+            <a class="btn btn-ghost" href="#creators">认识创作者</a>
+            <button class="btn btn-earth" id="shareHero" type="button">分享本站</button>
+          </div>
+          <div class="hero-stats" aria-label="平台核心数据">
+            <div class="stat"><b data-count="1860">0</b><span>原创视频作品（部）</span></div>
+            <div class="stat"><b data-count="320">0</b><span>签约创作者（位）</span></div>
+            <div class="stat"><b data-count="94">0</b><span>用户口碑好评率（%）</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="hero-frame">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23dcefdc'/%3E%3Cstop offset='0.55' stop-color='%23eef6e6'/%3E%3Cstop offset='1' stop-color='%23f6f0e0'/%3E%3C/linearGradient%3E%3ClinearGradient id='mist' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23ffffff' stop-opacity='0.85'/%3E%3Cstop offset='1' stop-color='%23ffffff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='640' cy='120' r='54' fill='%23f7e3b0' opacity='0.9'/%3E%3Cpath d='M0 420 Q160 330 330 400 T800 360 L800 550 L0 550 Z' fill='%23b7cfa9'/%3E%3Cpath d='M0 470 Q200 400 420 470 T800 430 L800 550 L0 550 Z' fill='%238fae82'/%3E%3Cg stroke='%234f7a4e' stroke-width='9' stroke-linecap='round'%3E%3Cpath d='M180 520 L214 300'/%3E%3Cpath d='M300 530 L332 330'/%3E%3Cpath d='M470 525 L436 350'/%3E%3Cpath d='M600 520 L648 320'/%3E%3C/g%3E%3Cg fill='%233f6b46'%3E%3Cpath d='M214 300 q46 -16 66 -54 q-44 6 -66 54z'/%3E%3Cpath d='M214 300 q-46 -14 -70 -50 q46 2 70 50z'/%3E%3Cpath d='M332 330 q42 -20 58 -58 q-42 10 -58 58z'/%3E%3Cpath d='M436 350 q-42 -18 -60 -54 q44 8 60 54z'/%3E%3Cpath d='M648 320 q44 -18 62 -56 q-44 10 -62 56z'/%3E%3C/g%3E%3Crect x='0' y='150' width='800' height='90' fill='url(%23mist)'/%3E%3Cg fill='%23ffffff' opacity='0.75'%3E%3Crect x='520' y='250' width='150' height='8' rx='4'/%3E%3Crect x='560' y='272' width='96' height='6' rx='3'/%3E%3C/g%3E%3C/svg%3E"
+                 alt="绿竹影视首屏主视觉：晨雾竹林与远山的自然影像场景" width="800" height="550">
+          </div>
+          <div class="hero-badge">
+            <b>本月主推 · 山径二十四节气</b>
+            8 集自然纪录短片，4K 高清正版，实景收音
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Focus · 焦点推荐</span>
+        <h2>绿竹影视本周焦点：一部主推大片与四条口碑短片</h2>
+        <p>焦点位由编辑组与用户投票共同决定，兼顾内容品质与社区活跃度，每周一更新。</p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'%3E%3Cdefs%3E%3ClinearGradient id='dawn' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f4d9a6'/%3E%3Cstop offset='0.5' stop-color='%23e7c194'/%3E%3Cstop offset='1' stop-color='%239c8a68'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1280' height='720' fill='url(%23dawn)'/%3E%3Ccircle cx='980' cy='200' r='86' fill='%23fff3cf' opacity='0.95'/%3E%3Cpath d='M0 500 Q240 380 520 470 T1280 430 L1280 720 L0 720 Z' fill='%236b6a4a' opacity='0.85'/%3E%3Cpath d='M0 580 Q300 500 640 570 T1280 520 L1280 720 L0 720 Z' fill='%23414732'/%3E%3Cg stroke='%232e3324' stroke-width='12' stroke-linecap='round'%3E%3Cpath d='M180 620 L210 300'/%3E%3Cpath d='M320 640 L352 330'/%3E%3Cpath d='M980 620 L1024 340'/%3E%3C/g%3E%3Cg fill='%233f5a37'%3E%3Cpath d='M210 300 q66 -22 92 -78 q-64 10 -92 78z'/%3E%3Cpath d='M210 300 q-64 -20 -96 -74 q64 6 96 74z'/%3E%3Cpath d='M1024 340 q-60 -24 -84 -76 q60 12 84 76z'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.6'%3E%3Crect x='760' y='520' width='300' height='9' rx='4'/%3E%3Crect x='820' y='548' width='180' height='7' rx='3'/%3E%3C/g%3E%3C/svg%3E"
+                 alt="《山径二十四节气·大雪》焦点封面：晨光下的山径与竹林" width="1280" height="720">
+          </div>
+          <div class="focus-body">
+            <div class="tag-row">
+              <span class="tag">品牌主推</span>
+              <span class="tag earth">自然纪录</span>
+              <span class="tag">4K 高清</span>
+            </div>
+            <h3>《山径二十四节气·大雪》：一条山径走完整个冬天的冷与暖</h3>
+            <p>摄制组在山中连续驻守 21 天，记录雪落前后的竹叶、溪流与林间鸟鸣。全片保留现场收音，不做配乐渲染，用最克制的镜头语言呈现季节的真实力量。</p>
+            <div class="meta">
+              <span class="who">作者：林间慢镜</span>
+              <span>时长 18:42</span>
+              <span>播放 32.6 万</span>
+              <span>口碑 9.4</span>
+            </div>
+            <div class="video-acts" style="margin-top:14px">
+              <button class="mini-btn like-btn" type="button" data-likes="2841" aria-pressed="false">👍 点赞 <span class="like-num">2841</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+              <button class="mini-btn report-btn" type="button">反馈</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="side-list">
+          <article class="side-item">
+            <div class="tag-row"><span class="tag earth">实用技巧</span></div>
+            <h4>竹林微距怎么拍？三种低成本补光方案实测</h4>
+            <p>一盏柔光板、一张白卡、一段反光布，在潮湿林地里也能拍出通透的叶脉质感。</p>
+            <div class="meta"><span class="who">竹影工坊</span><span>播放 12.1 万</span></div>
+          </article>
+          <article class="side-item">
+            <div class="tag-row"><span class="tag">人物访谈</span></div>
+            <h4>访谈｜从企业宣传片到自然纪录：一位摄影指导的十年转向</h4>
+            <p>聊设备、聊预算、也聊创作者如何在高强度商业项目里保住自己的创作节奏。</p>
+            <div class="meta"><span class="who">绿竹会客厅</span><span>播放 8.7 万</span></div>
+          </article>
+          <article class="side-item">
+            <div class="tag-row"><span class="tag earth">城市探索</span></div>
+            <h4>城市边缘的野径：三条被忽略的周末徒步路线</h4>
+            <p>公共交通可达，单程 2 小时以内，适合带着相机轻装出发的城市人。</p>
+            <div class="meta"><span class="who">路过人间</span><span>播放 15.3 万</span></div>
+          </article>
+          <article class="side-item">
+            <div class="tag-row"><span class="tag">创作幕后</span></div>
+            <h4>幕后｜《春笋》一片的同期声是怎么录下来的</h4>
+            <p>从防风毛套到录音角度，团队把设备清单与踩坑记录一次性公开。</p>
+            <div class="meta"><span class="who">声场笔记</span><span>播放 6.4 万</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主体视频列表 -->
+  <section id="videos" style="background:linear-gradient(180deg,#fff,#f4f9f2 60%,#fff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Original · 原创视频</span>
+        <h2>绿竹影视原创视频：六条值得完整看完的作品</h2>
+        <p>以下条目均来自绿竹影视官方发布与签约创作者，支持高清播放与正版授权，欢迎收藏后慢慢看。</p>
+      </div>
+
+      <div class="video-list">
+        <article class="video-item">
+          <span class="idx">01</span>
+          <div class="video-main">
+            <h3>春笋拔节的一夜：延时摄影 2400 帧完整记录</h3>
+            <p>用 12 小时延时记录竹笋破土的全过程，片尾附拍摄参数与器材说明，适合想入门延时摄影的创作者。</p>
+            <div class="tag-row"><span class="tag">延时摄影</span><span class="tag earth">知识科普</span></div>
+            <div class="video-acts">
+              <button class="mini-btn like-btn" type="button" data-likes="1976" aria-pressed="false">👍 点赞 <span class="like-num">1976</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+          <span class="score">播放 21.4 万 · 收藏 6.8 千</span>
+        </article>
+
+        <article class="video-item">
+          <span class="idx">02</span>
+          <div class="video-main">
+            <h3>一间竹编工作室的二十四小时：手作人的日常与账本</h3>
+            <p>从劈篾到上油，完整呈现一只竹篮的诞生，也记录了手作师傅对定价与传承的真实看法。</p>
+            <div class="tag-row"><span class="tag earth">手作 DIY</span><span class="tag">在地文化</span></div>
+            <div class="video-acts">
+              <button class="mini-btn like-btn" type="button" data-likes="1432" aria-pressed="false">👍 点赞 <span class="like-num">1432</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+          <span class="score">播放 17.9 万 · 收藏 5.2 千</span>
+        </article>
+
+        <article class="video-item">
+          <span class="idx">03</span>
+          <div class="video-main">
+            <h3>雨天的溪谷收音实验：把整条溪流装进耳机</h3>
+            <p>双耳录音与水下收音对照，附三条不同距离的采音位，适合做治愈影像与白噪音内容。</p>
+            <div class="tag-row"><span class="tag">治愈影像</span><span class="tag earth">创作幕后</span></div>
+            <div class="video-acts">
+              <button class="mini-btn like-btn" type="button" data-likes="988" aria-pressed="false">👍 点赞 <span class="like-num">988</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+          <span class="score">播放 9.6 万 · 收藏 4.1 千</span>
+        </article>
+
+        <article class="video-item">
+          <span class="idx">04</span>
+          <div class="video-main">
+            <h3>从零剪一支三分钟短片：新手常见的七个节奏问题</h3>
+            <p>用同一批素材剪出三个版本对照，讲清镜头长度、留白与转场之间的关系，教程向干货。</p>
+            <div class="tag-row"><span class="tag">教程干货</span><span class="tag earth">实用技巧</span></div>
+            <div class="video-acts">
+              <button class="mini-btn like-btn" type="button" data-likes="2210" aria-pressed="false">👍 点赞 <span class="like-num">2210</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+          <span class="score">播放 26.2 万 · 收藏 9.4 千</span>
+        </article>
+
+        <article class="video-item">
+          <span class="idx">05</span>
+          <div class="video-main">
+            <h3>带着孩子去山里过周末：一份低强度亲子影像清单</h3>
+            <p>路线、装备、拍摄分工都写清楚了，重点是不赶行程、不摆拍，记录孩子真实的探索状态。</p>
+            <div class="tag-row"><span class="tag earth">亲子成长</span><span class="tag">户外活动</span></div>
+            <div class="video-acts">
+              <button class="mini-btn like-btn" type="button" data-likes="1170" aria-pressed="false">👍 点赞 <span class="like-num">1170</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+          <span class="score">播放 11.3 万 · 收藏 3.6 千</span>
+        </article>
+
+        <article class="video-item">
+          <span class="idx">06</span>
+          <div class="video-main">
+            <h3>一杯春茶的完整旅程：从山场到茶桌的 96 小时</h3>
+            <p>跟拍采茶、杀青、揉捻到冲泡，做足工艺细节，同时解释消费者最关心的品质判断方法。</p>
+            <div class="tag-row"><span class="tag">生活方式</span><span class="tag earth">深度测评</span></div>
+            <div class="video-acts">
+              <button class="mini-btn like-btn" type="button" data-likes="1608" aria-pressed="false">👍 点赞 <span class="like-num">1608</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">♡ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+          <span class="score">播放 19.8 万 · 收藏 7.1 千</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌深度 / 关键词解析 -->
+  <section class="deep" id="deep">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Brand · 品牌深度</span>
+        <h2>读懂绿竹影视：自然影像品牌的内容方法论</h2>
+        <p>我们相信「绿竹影视」不只是一个名字，而是一套可被检验的创作标准。</p>
+      </div>
+      <div class="deep-grid">
+        <div>
+          <h3>绿竹影视是什么：从内容社区到企业级视频品牌</h3>
+          <p>绿竹影视起步于一支三人摄制小组，最早只是把周末进山的素材剪成短片，放在社区里与同好交流。随着作品积累，越来越多创作者希望通过一个更稳定的平台发布自己的自然影像，于是我们逐步搭建选题评审、拍摄支持、后期质检与版权登记四条链路，形成今天这家持续运营的视频品牌。对观众而言，绿竹影视意味着稳定的品质预期；对创作者而言，它是一个能把作品变成长期资产的内容生态。</p>
+          <p>作为绿竹影视官方网站，这里集中展示官方发布内容、签约创作者档案、专题企划与企业动态。我们坚持原创与正版，所有上架作品都完成素材授权确认；同时坚持高清交付，重点作品提供 4K 版本与独立音轨，方便企业客户与教育机构合规使用。这种对「匠心」的坚持，让绿竹影视在自然纪录片、生活纪实与实用教程三个垂直领域建立了口碑。</p>
+
+          <h3>核心优势：为什么创作者愿意把作品交给绿竹影视</h3>
+          <p>第一是选题陪跑。绿竹影视的编辑团队会在拍摄前参与选题讨论，帮助创作者把模糊的想法拆成可执行的镜头清单，避免拍完才发现素材无法支撑主题。第二是制作支持，品牌自有的器材库与后期工作流向签约创作者开放，降低个人创作的边际成本。第三是分发与版权，作品上线后由平台负责多渠道分发与版权登记，创作者可以专注于内容本身。第四是社区反馈，每条作品都能收到结构化评价，从画面、声音、节奏、信息量四个维度给出可改进建议。</p>
+          <p>这套机制让绿竹影视的内容生态保持多元：既有专业摄制组的深度纪录，也有新手创作者的第一支短片。我们内部常说，平台的价值不在于筛选出最完美的人，而在于陪伴那些愿意持续创作的人成长。</p>
+
+          <h3>品质控制：绿竹影视的三道质检与用户至上原则</h3>
+          <p>绿竹影视对每一条上线内容执行三道质检。第一道是事实与信息核查，教程类内容必须标注拍摄条件与适用范围，避免误导；第二道是视听规范，要求画面稳定、声音清楚、字幕准确，禁止使用来源不明的音乐与素材；第三道是价值观审核，涉及真人拍摄的内容必须取得授权，涉及未成年人的内容需额外确认监护同意。三道质检通过后作品才会进入推荐池。</p>
+          <p>我们同样重视观众的声音。评论区与评价区不是装饰，而是内容迭代的依据：播放完成率、收藏率与用户评价会共同影响一条视频的推荐权重。绿竹影视不承诺流量，但承诺公平——只要作品质量达到标准，就有机会被更多真实用户看到。这种「值得信赖」的机制，是品牌能够长期运营的基础。</p>
+
+          <h3>社会责任与行业影响力：让自然影像产生真实价值</h3>
+          <p>绿竹影视持续参与在地文化记录计划，为山区手艺人、乡村教师与生态保护工作者提供免费拍摄支持。过去一年，我们完成了 14 支公益短片，其中多支被用于地方文化展览与自然教育课程。品牌还面向学生群体开放实习名额，希望让更多年轻人理解影像背后的方法论，而不只是学会使用设备。</p>
+          <p>在行业层面，绿竹影视参与发起自然影像创作公约，倡导不打扰、不摆拍、不诱导的拍摄伦理。我们相信，一个有影响力的视频品牌，应该对拍摄对象与观众都保持诚实。这也是绿竹影视官网反复强调「真实、温暖、力量」的原因：真实是底线，温暖是方法，力量来自长期坚持。</p>
+        </div>
+
+        <aside class="deep-aside">
+          <div class="aside-card">
+            <h4>绿竹影视官方关键词</h4>
+            <ul>
+              <li>官方网站 · 官方发布频道</li>
+              <li>原创正版 · 高清交付</li>
+              <li>内容生态 · 创作者社区</li>
+              <li>垂直领域 · 自然影像</li>
+              <li>持续运营 · 品牌故事</li>
+            </ul>
+          </div>
+          <div class="aside-quote">
+            “我们不做最快的内容，只做能被反复打开的内容。绿竹影视的每一支片子，都希望观众在半年后仍愿意再看一遍。”
+            <div style="margin-top:10px;font-size:.8rem;font-weight:700;color:var(--earth-700)">—— 绿竹影视内容中心</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Series · 专题企划</span>
+        <h2>绿竹影视专题企划：三条正在更新的内容线</h2>
+        <p>专题由品牌发起、创作者共同参与，更新节奏与创作挑战同步推进。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic featured">
+          <span class="status">更新中 · 共 8 集</span>
+          <h3>山径二十四节气</h3>
+          <p>以一条真实山径为坐标，用一年时间记录节气变化。已更新至「大雪」，后续将覆盖小寒与立春。</p>
+          <ol>
+            <li>大雪：雪线以下的第一场白</li>
+            <li>小雪：被风翻动的竹叶声</li>
+            <li>立冬：山径上的最后一片落叶</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="status">征集中 · 报名开放</span>
+          <h3>我的第一支自然短片</h3>
+          <p>面向新人创作者的创作挑战，提供脚本模板、拍摄清单与一对一指导，优秀作品进入官方推荐池。</p>
+          <ol>
+            <li>投稿入口：官方投稿通道提交选题</li>
+            <li>评审标准：真实记录优先于技法炫技</li>
+            <li>公布节奏：每月 15 日公布入选名单</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 共 6 集</span>
+          <h3>手作人与他们的城市</h3>
+          <p>走进竹编、扎染、木作等六间小工作室，记录手艺人的日常账本与传承困境。</p>
+          <ol>
+            <li>竹编：一只篮子要劈多少根篾</li>
+            <li>扎染：蓝色在布上如何停留</li>
+            <li>木作：学徒三年后才被允许开料</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵 -->
+  <section id="creators" style="background:linear-gradient(180deg,#fff,#f4f9f2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Creators · 创作者</span>
+        <h2>绿竹影视签约创作者：六位把镜头对准真实生活的人</h2>
+        <p>创作者是内容生态的核心。以下档案由作者本人确认，作品数据每月更新一次。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar a1" aria-hidden="true">林</div>
+          <div>
+            <h3>林间慢镜</h3>
+            <div class="field">自然纪录 · 延时摄影</div>
+            <div class="nums">作品 46 · 粉丝 18.2 万</div>
+            <p>在山里待了七年的自由摄影师，擅长用长镜头记录节气变化，反对过度摆拍。他相信好的自然影像应该让观众忘记摄影机的存在，同时坚持每次拍摄后留出半小时做现场笔记。</p>
+            <button class="mini-btn author-btn" type="button" data-author="林间慢镜" data-info="绿竹影视签约创作者，专注自然纪录与延时摄影，代表作《山径二十四节气》《春笋拔节的一夜》。">查看作者</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a2" aria-hidden="true">竹</div>
+          <div>
+            <h3>竹影工坊</h3>
+            <div class="field">实用技巧 · 器材测评</div>
+            <div class="nums">作品 78 · 粉丝 24.6 万</div>
+            <p>前商业摄影助理，专门研究低成本拍摄方案，作品以步骤清晰、参数完整出名。他反对把器材当成门槛，常用最普通的设备做对照实验，帮助新手把注意力放回内容本身。</p>
+            <button class="mini-btn author-btn" type="button" data-author="竹影工坊" data-info="绿竹影视签约创作者，主攻低成本拍摄方案与器材实测，代表作《竹林微距补光方案》。">查看作者</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a3" aria-hidden="true">路</div>
+          <div>
+            <h3>路过人间</h3>
+            <div class="field">城市探索 · 旅行见闻</div>
+            <div class="nums">作品 52 · 粉丝 15.8 万</div>
+            <p>城市徒步与公共交通旅行爱好者，习惯用步行丈量城市边缘。她的片子很少出现地标，更多是街角、菜市场与公交站，希望记录普通人在城市里的真实节奏与生活质感。</p>
+            <button class="mini-btn author-btn" type="button" data-author="路过人间" data-info="绿竹影视签约创作者，专注城市探索与在地文化记录，代表作《城市边缘的野径》。">查看作者</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a4" aria-hidden="true">声</div>
+          <div>
+            <h3>声场笔记</h3>
+            <div class="field">声音设计 · 创作幕后</div>
+            <div class="nums">作品 34 · 粉丝 9.7 万</div>
+            <p>声音设计师出身，专注现场收音与声音叙事，习惯把设备清单和踩坑记录全部公开。他认为声音是被长期忽视的一半画面，愿意花更多时间讲清楚一条音轨是怎么做出来的。</p>
+            <button class="mini-btn author-btn" type="button" data-author="声场笔记" data-info="绿竹影视签约创作者，专注现场收音与声音设计，代表作《雨天的溪谷收音实验》。">查看作者</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a5" aria-hidden="true">会</div>
+          <div>
+            <h3>绿竹会客厅</h3>
+            <div class="field">人物访谈 · 行业观察</div>
+            <div class="nums">作品 61 · 粉丝 21.3 万</div>
+            <p>绿竹影视官方访谈栏目主理人，长期对话创作者与行业从业者，提问直接、不绕弯子。她关注创作者如何在商业项目与个人表达之间找到平衡，也关注行业里那些不被看见的岗位。</p>
+            <button class="mini-btn author-btn" type="button" data-author="绿竹会客厅" data-info="绿竹影视官方访谈栏目，专注创作者访谈与行业观察，代表作《十年转向》。">查看作者</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a6" aria-hidden="true">野</div>
+          <div>
+            <h3>野径食谱</h3>
+            <div class="field">美食烹饪 · 户外活动</div>
+            <div class="nums">作品 43 · 粉丝 13.5 万</div>
+            <p>把厨房搬到户外的美食创作者，擅长用一口锅完成整餐，强调食材来源与季节感。她的视频节奏不快，常保留切菜与柴火的声音，希望观众在忙碌的一天里获得一点治愈。</p>
+            <button class="mini-btn author-btn" type="button" data-author="野径食谱" data-info="绿竹影视签约创作者，专注户外烹饪与季节食材，代表作《一杯春茶的完整旅程》。">查看作者</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Voices · 口碑评价</span>
+        <h2>用户怎么说绿竹影视：来自评论区的六条真实反馈</h2>
+        <p>评价区不做筛选美化，只做重复内容合并，保留不同维度的真实声音。</p>
+      </div>
+      <div class="comment-wall">
+        <article class="comment">
+          <p>「春笋」那期我连看了三遍，延时部分的节奏控制得太好了，没有多余的配乐，反而更有力量。作为绿竹影视的老用户，这种品质很稳定。</p>
+          <div class="cmeta"><span>@山脚下的猫</span><span class="stars">★★★★★</span></div>
+        </article>
+        <article class="comment">
+          <p>教程向内容是真的干货，参数、机位、后期步骤都写得很清楚，跟着做了一遍确实有效。唯一建议是希望能出配套的素材清单下载。</p>
+          <div class="cmeta"><span>@小徐在拍摄</span><span class="stars">★★★★☆</span></div>
+        </article>
+        <article class="comment">
+          <p>我是从短视频平台刷到然后专门找过来的，官网的整体排版比想象中舒服，视频加载也快，高清版看起来差别很明显。</p>
+          <div class="cmeta"><span>@阿棠</span><span class="stars">★★★★★</span></div>
+        </article>
+        <article class="comment">
+          <p>作为企业客户，我们采购了两支宣传片的授权，流程规范、版权文件齐全，这点比很多平台靠谱。希望后续能增加教育场景的打包方案。</p>
+          <div class="cmeta"><span>@品牌部老周</span><span class="stars">★★★★☆</span></div>
+        </article>
+        <article class="comment">
+          <p>投稿过一次，编辑给了很详细的修改建议，虽然最后没入选，但收获比单纯涨播放量更大。这种陪跑式的社区氛围在现在的平台里不多见。</p>
+          <div class="cmeta"><span>@南风记录</span><span class="stars">★★★★★</span></div>
+        </article>
+        <article class="comment">
+          <p>希望访谈栏目能更频繁一点，每次看都意犹未尽。另外建议评论区增加按时间排序，找往期讨论会方便一些。</p>
+          <div class="cmeta"><span>@剪辑室的灯</span><span class="stars">★★★★☆</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作伙伴 -->
+  <section id="news" style="background:linear-gradient(180deg,#fff,#f7f4ec)">
+    <div class="wrap">
+      <div class="split-grid">
+        <div>
+          <div class="sec-head">
+            <span class="sec-tag">News · 企业动态</span>
+            <h2>绿竹影视企业动态与内容更新</h2>
+            <p>官方发布节奏、扶持计划与合作进展，均在此同步。</p>
+          </div>
+          <ul class="news-list">
+            <li>
+              <time datetime="2026-11-28">11-28</time>
+              <div>
+                <h3>创作者扶持计划第三期开放报名</h3>
+                <p>本期提供 20 个名额，包含器材借用、后期指导与官方推荐位，报名截止 12 月 20 日。</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-11-21">11-21</time>
+              <div>
+                <h3>《山径二十四节气》完成第八集上线</h3>
+                <p>「大雪」一集新增 4K 版本与独立音轨，已同步开放企业授权申请。</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-11-12">11-12</time>
+              <div>
+                <h3>绿竹影视与三家自然教育机构达成内容合作</h3>
+                <p>后续将联合开发面向青少年的自然影像课程，首批课程预计于明年初上线。</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-10-30">10-30</time>
+              <div>
+                <h3>站点完成播放器与搜索体验升级</h3>
+                <p>新增关键词联想与筛选反馈，移动端播放稳定性同步优化，欢迎提交使用反馈。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="sec-head">
+            <span class="sec-tag">Partners · 合作品牌</span>
+            <h2>与我们同行的伙伴</h2>
+            <p>绿竹影视与机构伙伴共同推进内容品质与创作伦理。</p>
+          </div>
+          <div class="partner-wall">
+            <div class="partner"><i aria-hidden="true"></i>青山自然教育</div>
+            <div class="partner"><i aria-hidden="true"></i>竹里手作联盟</div>
+            <div class="partner"><i aria-hidden="true"></i>溪谷声音实验室</div>
+            <div class="partner"><i aria-hidden="true"></i>南岭影像合作社</div>
+            <div class="partner"><i aria-hidden="true"></i>城市慢行计划</div>
+            <div class="partner"><i aria-hidden="true"></i>春茶产业协会</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Help · 帮助中心</span>
+        <h2>绿竹影视常见问题</h2>
+        <p>关于观看、投稿、授权与社区规范，先看这里；仍有疑问可通过页脚联系方式反馈。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>绿竹影视的内容是原创正版吗？</summary>
+          <p>是的。所有上架作品均完成素材授权确认与版权登记，官方发布内容由品牌自有团队或签约创作者制作，转载需获得书面授权。</p>
+        </details>
+        <details>
+          <summary>如何投稿自己的作品？</summary>
+          <p>点击页头「投稿」按钮填写选题与作品信息，编辑团队会在 5 个工作日内回复。首次投稿建议附上 1 分钟以内的样片与完整脚本。</p>
+        </details>
+        <details>
+          <summary>提供 4K 高清下载吗？</summary>
+          <p>重点作品提供 4K 版本，个人观看可直接在线播放最高画质；企业及教育机构可通过授权申请获取高清源文件与独立音轨。</p>
+        </details>
+        <details>
+          <summary>创作者扶持计划需要什么条件？</summary>
+          <p>面向持续创作的自然影像、生活纪实与教程类创作者，需提交近半年至少两件完整作品，通过评审后进入扶持名单。</p>
+        </details>
+        <details>
+          <summary>视频可以用于商业项目吗？</summary>
+          <p>需单独申请商用授权。绿竹影视会根据使用场景、投放范围与期限给出授权方案，未经授权不得用于广告、培训或二次分发。</p>
+        </details>
+        <details>
+          <summary>社区评价会影响作品推荐吗？</summary>
+          <p>会。播放完成率、收藏率与用户评价共同影响推荐权重，但我们不鼓励刷量行为，异常数据会被清理并影响账号信用。</p>
+        </details>
+      </div>
+
+      <div class="cta" style="margin-top:clamp(26px,4vw,44px)">
+        <div>
+          <h2>把你的第一支自然短片交给绿竹影视</h2>
+          <p>无论是城市边缘的一条野径，还是厨房里的一顿晚饭，只要真实、有细节，我们都愿意认真看完。投稿通道长期开放，期待你的作品。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitOpen2" type="button">立即投稿</button>
+          <button class="btn btn-ghost copy-btn" type="button">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>绿竹影视</b>
+        <p>绿竹影视官方网站 · 原创高清视频品牌</p>
+        <p>专注自然影像与真实生活记录，为企业与创作者搭建品质内容生态。</p>
+        <p>内容合作：studio@greenbamboo.example</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#videos">原创视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者名录</a></li>
+          <li><a href="#deep">品牌深度</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>关于品牌</h3>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#hero">官方发布</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>参与社区</h3>
+        <ul>
+          <li><a href="#hero" id="footSubmit">作品投稿</a></li>
+          <li><a href="#topics">创作挑战 · 报名</a></li>
+          <li><a href="#faq">版权与授权</a></li>
+          <li><a href="#hero" class="copy-btn" role="button">分享本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 绿竹影视 版权所有 · 持续运营中</span>
+      <span>备案号：绿竹影视备 2026-0117 号 · 官方网站</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 760){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索前端反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchTargets = [
+    {el:'focus', words:['焦点','推荐','山径','节气','大雪','竹']},
+    {el:'videos', words:['视频','原创','延时','微距','收音','剪辑','教程','茶','亲子','竹编']},
+    {el:'topics', words:['专题','企划','挑战','报名','手作']},
+    {el:'creators', words:['作者','创作者','林间慢镜','竹影工坊','路过人间','声场笔记','会客厅','食谱']},
+    {el:'deep', words:['品牌','官网','企业','深度','解析','绿竹影视']},
+    {el:'voices', words:['评价','口碑','用户','评论']},
+    {el:'news', words:['动态','合作','伙伴','更新']},
+    {el:'faq', words:['帮助','问题','授权','投稿','版权','下载']}
+  ];
+  var highlightEl = null;
+  function clearHighlight(){
+    if(highlightEl){ highlightEl.classList.remove('search-highlight'); highlightEl = null; }
+  }
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    clearHighlight();
+    if(!q){
+      if(searchFeedback){
+        searchFeedback.textContent = '请输入关键词，例如「延时摄影」「作者」「投稿」「授权」。';
+        searchFeedback.classList.add('show');
+      }
+      return;
+    }
+    var hit = null;
+    for(var i=0;i<searchTargets.length;i++){
+      var group = searchTargets[i];
+      for(var j=0;j<group.words.length;j++){
+        if(group.words[j].indexOf(q) !== -1 || q.indexOf(group.words[j]) !== -1){
+          hit = group; break;
+        }
+      }
+      if(hit) break;
+    }
+    if(searchFeedback){
+      if(hit){
+        var target = document.getElementById(hit.el);
+        searchFeedback.textContent = '找到与「' + q + '」相关的内容板块，已为你定位，可继续浏览相关条目。';
+        searchFeedback.classList.add('show');
+        if(target){
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+          target.classList.add('search-highlight');
+          highlightEl = target;
+          setTimeout(clearHighlight, 2600);
+        }
+      }else{
+        searchFeedback.textContent = '暂时没有与「' + q + '」完全匹配的内容，可试试「自然」「教程」「创作者」「专题」等关键词。';
+        searchFeedback.classList.add('show');
+      }
+    }
+    showToast('搜索：' + q);
+  }
+  if(searchBtn){ searchBtn.addEventListener('click', doSearch); }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+  }
+
+  /* ---------- 点赞 / 收藏 切换 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    if(!btn.querySelector('.like-num')) return;
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var current = parseInt(numEl.textContent, 10) || base;
+      var next = liked ? current - 1 : current + 1;
+      numEl.textContent = String(next);
+      btn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      btn.classList.toggle('liked', !liked);
+      showToast(liked ? '已取消点赞' : '感谢点赞，这一票很重要');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', faved ? 'false' : 'true');
+      btn.classList.toggle('faved', !faved);
+      btn.innerHTML = faved ? '♡ 收藏' : '♥ 已收藏';
+      showToast(faved ? '已取消收藏' : '已加入收藏，可在个人中心查看');
+    });
+  });
+
+  /* ---------- 弹窗基础 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    if(!mask) return;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    if(!mask) return;
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  if(modalClose){ modalClose.addEventListener('click', closeModal); }
+  if(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var text = '绿竹影视官方网站 · 原创高清视频平台';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动分享');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动分享');
+    }
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      copyLink();
+    });
+  });
+
+  /* ---------- 分享弹窗 ---------- */
+  var shareHero = document.getElementById('shareHero');
+  if(shareHero){
+    shareHero.addEventListener('click', function(){
+      openModal('分享绿竹影视',
+        '<p>把绿竹影视官方网站分享给喜欢自然影像的朋友。选择你常用的平台：</p>' +
+        '<div class="share-row">' +
+          '<button type="button" data-share="微信">微信</button>' +
+          '<button type="button" data-share="微博">微博</button>' +
+          '<button type="button" data-share="QQ">QQ</button>' +
+          '<button type="button" data-share="复制链接">复制链接</button>' +
+        '</div>' +
+        '<p style="margin-top:14px;font-size:.8rem;color:#8a968a">官方提示：分享内容请保留品牌信息，勿用于商业推广。</p>');
+      bindShare();
+    });
+  }
+  function bindShare(){
+    modalBody.querySelectorAll('[data-share]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var ch = b.getAttribute('data-share');
+        if(ch === '复制链接'){ copyLink(); closeModal(); return; }
+        showToast('已唤起' + ch + '分享（演示）');
+        closeModal();
+      });
+    });
+  }
+
+  /* ---------- 反馈弹窗 ---------- */
+  document.querySelectorAll('.report-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('内容反馈',
+        '<p>如发现内容问题，请选择类型并留下简要说明，我们会在 3 个工作日内处理。</p>' +
+        '<label for="fbType">反馈类型</label>' +
+        '<select id="fbType"><option>画面/声音质量问题</option><option>信息错误</option><option>版权相关</option><option>社区规范</option></select>' +
+        '<label for="fbText">问题说明</label>' +
+        '<textarea id="fbText" rows="3" placeholder="请描述具体位置与问题"></textarea>' +
+        '<div class="share-row"><button type="button" id="fbSend" style="background:#1f4d3a;color:#fff;border-color:#1f4d3a">提交反馈</button></div>');
+      var send = document.getElementById('fbSend');
+      if(send){
+        send.addEventListener('click', function(){
+          var t = document.getElementById('fbText');
+          if(!t || !t.value.trim()){ showToast('请填写问题说明'); return; }
+          closeModal();
+          showToast('反馈已提交，感谢你帮助绿竹影视变得更好');
+        });
+      }
+    });
+  });
+
+  /* ---------- 作者弹窗 ---------- */
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author') || '创作者';
+      var info = btn.getAttribute('data-info') || '';
+      openModal('创作者 · ' + name,
+        '<p>' + info + '</p>' +
+        '<p style="font-size:.82rem;color:#8a968a">绿竹影视对签约创作者提供选题陪跑、器材支持与版权登记服务。</p>' +
+        '<div class="share-row"><button type="button" onclick="document.getElementById(\'modalMask\').classList.remove(\'show\');document.body.style.overflow=\'\'">关闭</button></div>');
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  function openSubmit(){
+    openModal('作品投稿',
+      '<p>填写基本信息即可提交选题，编辑团队会在 5 个工作日内回复。请确保作品为原创且素材授权清晰。</p>' +
+      '<label for="subName">称呼</label>' +
+      '<input id="subName" type="text" placeholder="怎么称呼你">' +
+      '<label for="subTitle">作品标题</label>' +
+      '<input id="subTitle" type="text" placeholder="例如：竹林里的一场雨">' +
+      '<label for="subType">内容类型</label>' +
+      '<select id="subType"><option>自然纪录</option><option>生活纪实</option><option>教程干货</option><option>人物访谈</option><option>其他</option></select>' +
+      '<label for="subDesc">简介</label>' +
+      '<textarea id="subDesc" rows="3" placeholder="简单说明拍摄背景与作品亮点"></textarea>' +
+      '<div class="share-row"><button type="button" id="subSend" style="background:#1f4d3a;color:#fff;border-color:#1f4d3a">提交投稿</button></div>');
+    var send = document.getElementById('subSend');
+    if(send){
+      send.addEventListener('click', function(){
+        var n = document.getElementById('subName');
+        var t = document.getElementById('subTitle');
+        if(!n || !n.value.trim()){ showToast('请填写称呼'); return; }
+        if(!t || !t.value.trim()){ showToast('请填写作品标题'); return; }
+        closeModal();
+        showToast('投稿已提交，我们会尽快联系你');
+      });
+    }
+  }
+  var submitOpen = document.getElementById('submitOpen');
+  var submitOpen2 = document.getElementById('submitOpen2');
+  var footSubmit = document.getElementById('footSubmit');
+  if(submitOpen) submitOpen.addEventListener('click', openSubmit);
+  if(submitOpen2) submitOpen2.addEventListener('click', openSubmit);
+  if(footSubmit) footSubmit.addEventListener('click', function(e){ e.preventDefault(); openSubmit(); });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 核心数据数字滚动 ---------- */
+  var counters = document.querySelectorAll('[data-count]');
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+    var start = null;
+    var dur = 1100;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(target * eased));
+      if(p < 1) requestAnimationFrame(step);
+      else el.textContent = String(target);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          animateCount(en.target);
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.4});
+    counters.forEach(function(c){ io.observe(c); });
+  }else{
+    counters.forEach(function(c){ c.textContent = c.getAttribute('data-count'); });
+  }
+})();
+</script>
+</body>
+            </html>
